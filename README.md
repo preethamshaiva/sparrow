@@ -1,6 +1,6 @@
 # sparrow — Live Chat App
 
-live here : https://preetham078.github.io/sparrow/
+live here : https://preethamshaiva.github.io/sparrow/
 
 Real-time web chat allowing members to join, see message history, and reply instantly with a polished UI.
 
